@@ -27,8 +27,6 @@ I am currently pursuing a **Degree in Data Science** at **Tunku Abdul Rahman Uni
 
 ### 📊 GitHub Statistics
 
-*(Note: Replace YOUR_GITHUB_USERNAME with your real username below)*
-
 <p align="left">
   <img src="https://vercel.app" alt="Justin's GitHub Stats" height="150" />
   <img src="https://vercel.app" alt="Top Languages" height="150" />
